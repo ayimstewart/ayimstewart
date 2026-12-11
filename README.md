@@ -11,9 +11,9 @@
 
 ## 🧭 About me
 - 🪖 U.S. Army Reserve CBRN Specialist (74D), transitioning to IT Specialist (25B)
-- ✈️ Aircraft Mechanic at Lockheed Martin (C-130), working in a regulated defense environment
+- ✈️ Aircraft Mechanic at Lockheed Martin (C-130)
 - 🎓 Studying Applied Computer Science at Purdue Global
-- 🔐 Building hands-on security labs and tools, and documenting every step
+- 🔐 Building me
 
 ## 📜 Certifications
 <p>
@@ -22,9 +22,9 @@
 </p>
 
 ## 💼 Experience
-- **Network Security & Support Intern**, Year Up United: alert triage, least-privilege access controls, and Python automation for security checks
-- **Aircraft Mechanic**, Lockheed Martin
-- **CBRN Specialist**, U.S. Army Reserve
+- **Network Security & Support Intern**
+- **Aircraft Mechanic**
+- **CBRN Specialist**
 
 ## 🛠️ Tech I work with
 <p>
