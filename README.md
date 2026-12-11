@@ -31,15 +31,9 @@
   <img src="https://skillicons.dev/icons?i=python,linux,bash,powershell,aws,azure,docker,git,githubactions,terraform&theme=dark"/>
 </p>
 
-## 🚧 Project Rebuild: what I'm building now
-I'm rebuilding my portfolio from scratch, step by step, with documented commits and write-ups.
-
 | Project | What it shows | Status |
 |---|---|---|
 | 🧪 **[Virtual Security Lab](https://github.com/ayimstewart/attack-detect-respond-lab)** | Attack, detect and respond with Kali, a Windows victim and a SIEM (Wazuh) | 🔨 In progress |
-| 🛡️ **API Security Monitor** | Detecting brute force, scanning and injection in API traffic, mapped to the OWASP API Top 10 | 🔨 In progress |
-| 📋 **Policy Agent** | RAG assistant for NIST 800-53 and RMF compliance | ⏳ Planned |
-| 🚦 **Rate Limiter** | Abuse and DoS protection algorithms | ⏳ Planned |
 
 ## 🎯 Focus areas
 Security operations · Detection engineering · Cloud security · GRC and compliance (NIST 800-53 / RMF)
