@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Stewart Ayim 👋</h1>
+<h1 align="center">Hi, I'm Stewart Ayim </h1>
 <h3 align="center">Cybersecurity | Cloud Security | U.S. Army Soldier</h3>
 <p align="center"><b>🔒 Active DoD Secret Clearance</b></p>
 
