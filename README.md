@@ -33,7 +33,7 @@
 
 | Project | What it shows | Status |
 |---|---|---|
-| 🧪 **[Virtual Security Lab](https://github.com/ayimstewart/attack-detect-respond-lab)** | Attack, detect and respond with Kali, a Windows victim and a SIEM (Wazuh) | 🔨 In progress |
+| 🧪 **[Virtual Security Lab](https://github.com/ayimstewart/attack-detect-respond-lab)** | Attack, detect and respond with Kali, a Windows victim and a SIEM (Wazuh) | ✅ Done |
 
 ## 🎯 Focus areas
 Security operations · Detection engineering · Cloud security · GRC and compliance (NIST 800-53 / RMF)
