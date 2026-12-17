@@ -13,7 +13,7 @@
 - 🪖 U.S. Army Reserve CBRN Specialist (74D), transitioning to IT Specialist (25B)
 - ✈️ Aircraft Mechanic at Lockheed Martin (C-130)
 - 🎓 Studying Applied Computer Science at Purdue Global
-- 🔐 Building me
+- 🔐 Building hands-on security labs and tools, and documenting every step
 
 ## 📜 Certifications
 <p>
@@ -33,7 +33,8 @@
 
 | Project | What it shows | Status |
 |---|---|---|
-| 🧪 **[Virtual Security Lab](https://github.com/ayimstewart/attack-detect-respond-lab)** | Attack, detect and respond with Kali, a Windows victim and a SIEM (Wazuh) | ✅ Done |
+| 🎣 **[Phishing Form Checker](https://github.com/ayimstewart/phishing-checker)** | Chrome extension that blocks risky password submissions; 7 automated browser tests | ✅ Released |
+| 🧪 **[Virtual Security Lab](https://github.com/ayimstewart/attack-detect-respond-lab)** | Attack, detect and respond with Kali, a Windows victim and a SIEM (Wazuh) | 🔨 In progress |
 
 ## 🎯 Focus areas
 Security operations · Detection engineering · Cloud security · GRC and compliance (NIST 800-53 / RMF)
