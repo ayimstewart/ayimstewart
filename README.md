@@ -1,43 +1,46 @@
-<h1 align="center">Hi, I'm Stewart Ayim </h1>
-<h3 align="center">Cybersecurity | Cloud Security | U.S. Army Soldier</h3>
-<p align="center"><b>🔒 Active DoD Secret Clearance</b></p>
+# Stewart Ayim
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/stewartayim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:ayimstewart05@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+**DevSecOps & Cloud Security | Infrastructure Automation | Security Operations**
 
----
+CompTIA Security+ · AWS Certified Solutions Architect – Associate · Active DoD Secret clearance
 
-## 🧭 About me
-- 🪖 U.S. Army Reserve CBRN Specialist (74D), transitioning to IT Specialist (25B)
-- ✈️ Aircraft Mechanic at Lockheed Martin (C-130)
-- 🎓 Studying Applied Computer Science at Purdue Global
-- 🔐 Building hands-on security labs and tools, and documenting every step
+[LinkedIn](https://www.linkedin.com/in/stewartayim) · [Email](mailto:ayimstewart05@gmail.com)
 
-## 📜 Certifications
-<p>
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</p>
+## About
 
-## 💼 Experience
-- **Network Security & Support Intern**
-- **Aircraft Mechanic**
-- **CBRN Specialist**
+I am an Applied Computer Science student, U.S. Army Reserve CBRN Specialist (74D), and Lockheed Martin C-130 production employee building practical skills in secure infrastructure, automation, and defensive cybersecurity.
 
-## 🛠️ Tech I work with
-<p>
-  <img src="https://skillicons.dev/icons?i=python,linux,bash,powershell,aws,azure,docker,git,githubactions,terraform&theme=dark"/>
-</p>
+My independent portfolio focuses on reproducible labs, tested configurations, security evidence, and clear engineering documentation.
 
-| Project | What it shows | Status |
-|---|---|---|
-| 🎣 **[Phishing Form Checker](https://github.com/ayimstewart/phishing-checker)** | Chrome extension that blocks risky password submissions; 7 automated browser tests | ✅ Released |
-| 🧪 **[Virtual Security Lab](https://github.com/ayimstewart/attack-detect-respond-lab)** | Attack, detect and respond with Kali, a Windows victim and a SIEM (Wazuh) | 🔨 In progress |
+## Featured projects
 
-## 🎯 Focus areas
-Security operations · Detection engineering · Cloud security · GRC and compliance (NIST 800-53 / RMF)
+| Project | Engineering evidence | Status |
+| --- | --- | --- |
+| [Attack, Detect, Respond Lab](https://github.com/ayimstewart/attack-detect-respond-lab) | Wazuh, Windows, Sysmon, segmented networking, custom T1046 detection and documented triage | In progress |
+| [Phishing Form Checker](https://github.com/ayimstewart/phishing-checker) | Browser security extension with a [live project page](https://ayimstewart.github.io/phishing-checker/), release, and seven documented browser tests | Released |
 
----
-<p align="center"><i>Every project here is built, tested and documented by me. Ask me about any commit.</i></p>
+## Engineering roadmap
+
+These are planned lab projects, not completed accomplishments.
+
+| Project | Planned focus |
+| --- | --- |
+| Secure Infrastructure Automation | RHEL, Terraform, Ansible, GitLab CI/CD, vulnerability scanning and STIG-aligned assessment |
+| Enterprise Infrastructure Monitoring | Nagios, Splunk, Python, Bash, recovery validation and operational metrics |
+| Detection Engineering expansion | Additional Wazuh detections, reproducible alert validation and incident response reports |
+
+## Technical focus
+
+- **Infrastructure:** Linux, networking, virtualisation, AWS, Terraform
+- **Automation:** Python, Bash, PowerShell, Git, Docker, CI/CD
+- **Security:** Wazuh, Sysmon, MITRE ATT&CK, NIST 800-53 and RMF concepts
+
+## Experience and credentials
+
+- Lockheed Martin — C-130 production
+- U.S. Army Reserve — CBRN Specialist (74D)
+- Network Security & Support Intern
+- CompTIA Security+
+- AWS Certified Solutions Architect – Associate
+
+All lab work is conducted independently on authorised systems. This portfolio does not represent employer infrastructure or official DoD compliance certification.
